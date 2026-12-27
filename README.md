@@ -1,2 +1,2 @@
 # nand2tetris
-Building a computer from first principles through the Nand2Tetris course — digital logic, computer architecture, Hack CPU, assembler, and software tools.
+Nand2Tetris Part I — Building a computer from logic gates to a Hack assembler.
