@@ -15,7 +15,7 @@ def assemble_c_instruction(dest, comp, jump):
     machine_code = "111"+comp_bits+dest_bits+jump_bits
 
     return machine_code
-
-print(assemble_c_instruction("DM", "D+1", "JGT"))
-print(assemble_c_instruction("D", "M", None))
-print(assemble_c_instruction(None, "0", "JMP"))
+if __name__ == "__main__":  
+    print(assemble_c_instruction("DM", "D+1", "JGT"))
+    print(assemble_c_instruction("D", "M", None))
+    print(assemble_c_instruction(None, "0", "JMP"))

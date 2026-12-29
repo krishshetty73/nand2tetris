@@ -15,3 +15,9 @@ def parser(instruction):
         comp = instruction
     return dest, comp, jump
 
+def clean_instruction(instruction):
+
+    code = instruction.split("//")
+    code = code[0]
+    code = code.strip() #code = instruction.split("//")[0].strip()
+    return code
